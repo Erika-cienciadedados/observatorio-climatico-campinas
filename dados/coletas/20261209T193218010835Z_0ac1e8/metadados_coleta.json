@@ -1,0 +1,24 @@
+{
+  "coletado_em_utc": "2026-12-09T19:32:18.010835+00:00",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9056&longitude=-47.0608&start_date=2026-09-01&end_date=2026-09-30&daily=temperature_2m_min%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=America%2FSao_Paulo",
+  "parametros": {
+    "latitude": -22.9056,
+    "longitude": -47.0608,
+    "start_date": "2026-09-01",
+    "end_date": "2026-09-30",
+    "daily": "temperature_2m_min,temperature_2m_max,precipitation_sum",
+    "timezone": "America/Sao_Paulo"
+  },
+  "modelo_solicitado": null,
+  "nota_modelo": "Parâmetro models omitido; não atribuir modelo específico.",
+  "latitude_retornada": -22.952549,
+  "longitude_retornada": -47.066803,
+  "timezone_retornado": "America/Sao_Paulo",
+  "unidades_retornadas": {
+    "time": "iso8601",
+    "temperature_2m_min": "°C",
+    "temperature_2m_max": "°C",
+    "precipitation_sum": "mm"
+  },
+  "quantidade_dias": 30
+}
