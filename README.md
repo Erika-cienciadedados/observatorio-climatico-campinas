@@ -243,3 +243,8 @@ O projeto demonstra a aplicação prática de ferramentas de Ciência de Dados n
 A preservação das evidências de coleta, as verificações de qualidade e a documentação das limitações contribuem para a transparência e a possibilidade de reprodução das análises.
 
 O Observatório Climático de Campinas pode servir como base para estudos posteriores, incluindo a ampliação do período analisado e a comparação entre diferentes fontes meteorológicas.
+Dashboard interativo — Streamlit
+O projeto possui um dashboard desenvolvido em Python com Streamlit, que apresenta os indicadores climáticos de Campinas referentes a setembro de 2026.O painel inclui:- Média das temperaturas máximas e mínimas.
+- Precipitação acumulada.
+- Visualização dos dados históricos disponíveis.
+- Gráficos de temperaturas e precip
